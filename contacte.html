@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EX3-Elden Ring</title>
+
+</head>
+
+<body>
+    <header>
+        <h1>GABRIEL PANCHA QAURTIM</h1>
+    </header>
+    <section>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inici</a></li>
+                <li><a href="sobremi.html">Sobre mi</a></li>
+                <li><a href="critica.html">Critica</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a class="active" href="contacte.html">Contacte</a></li>
+            </ul>
+        </nav>
+            <form name="formulari" id="formulari" action="gracies.html">
+            <fieldset>
+                <legend>Contacte</legend>
+                <div class="grup-input">
+                    <label for="nom" class="obligatori">Nom:</label><br>
+                    <input type="text" id="nom" name="nom" pattern="[A-Za-z]+" required><br><br>
+                </div>
+                <div class="grup-input">
+                <label for="cognom"  class="obligatori">Primer cognom:</label><br>
+                <input type="text" id="cognom" name="cognom" pattern="[A-Za-z]+" required><br><br>
+                </div>
+
+                <label for="edat" class="obligatori">Edat:</label><br>
+                <input type="number" id="edat" name="edat" min="1" max="120" required><br><br>
+
+                <div class="grup-input">
+                    <label for="dni" class="obligatori">DNI:</label><br>
+                    <input type="text" id="dni" name="dni" pattern="[0-9]{8}[A-Za-z]" placeholder="Ex: 12345678A"
+                        title="Introdueix 8 números i una lletra" required><br><br>
+                    <span class="missatge-error">Introdueix un DNI valid.</span>
+                </div>
+
+                <label for="cp">Codi postal:</label><br>
+                <input type="text" id="cp" name="cp" pattern="[0-9]{5}" title="Introdueix 5 números"
+                    placeholder="Escriu el codi postal"><br><br>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Experiència amb la saga Souls</legend>
+
+                <p>Has jugat algun joc de la saga Souls?</p>
+
+                <input type="radio" id="si" name="souls" value="si" required>
+                <label for="si">Sí</label><br>
+
+                <input type="radio" id="no" name="souls" value="no">
+                <label for="no">No</label><br><br>
+
+                <label for="motiu">Per què? Explica la teva experiència:</label><br>
+                <textarea id="motiu" name="motiu" rows="5" cols="40"
+                    placeholder="Escriu aquí la teva resposta..."></textarea><br><br>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Notícies</legend>
+
+                <label for="email" class="obligatori">Correu electrònic:</label><br>
+                <input type="email" id="email" name="email" placeholder="exemple@gmail.com" required><br><br>
+
+                <input type="checkbox" id="noticies" name="noticies" value="si">
+                <label for="noticies">Vull rebre notícies i novetats d'Elden Ring al meu correu
+                    electrònic.</label><br><br>
+
+                <input type="checkbox" id="termes" name="termes" value="acceptat" required>
+                <label for="termes" class="obligatori">Accepto els termes i condicions.</label><br><br>
+
+                <button type="submit" value="Enviar formulari">Enviar formulari</button>
+
+                <button type="reset" value="Esborrar">Esborrar</button>
+
+            </fieldset>
+        </form>
+    </section>
+    <footer>
+        <p>1 Samuel 17:50-51</p>
+    </footer>
+</body>
+
+</html>
